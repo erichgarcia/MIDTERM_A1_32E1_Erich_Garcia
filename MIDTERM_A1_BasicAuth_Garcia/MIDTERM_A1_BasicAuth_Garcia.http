@@ -1,0 +1,6 @@
+@MIDTERM_A1_BasicAuth_Garcia_HostAddress = http://localhost:5119
+
+GET {{MIDTERM_A1_BasicAuth_Garcia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
